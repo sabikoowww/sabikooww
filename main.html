@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Bowl-ToGo | Nazarbayev University</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+<!-- Navbar (semantic tag) -->
+<nav class="w3-top w3-white w3-padding w3-card">
+  <div class="w3-bar w3-white w3-padding w3-card" style="letter-spacing:4px;">
+    <a href="#home" class="w3-bar-item w3-button">Bowl-ToGo</a>
+    <button id="themeBtn" class="w3-button">Dark Theme</button>
+    <!-- Right-sided navbar links. Hide them on small screens -->
+    <div class="w3-right w3-hide-small">
+      <a href="#about" class="w3-bar-item w3-button">About</a>
+      <a href="#build" class="w3-bar-item w3-button">Build</a>
+      <a href="#quiz" class="w3-bar-item w3-button">Quiz</a>
+      <a href="#team" class="w3-bar-item w3-button">Team</a>
+      <a href="#contact" class="w3-bar-item w3-button">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<!-- Header -->
+<header class="w3-display-container w3-content w3-wide" style="max-width:1600px;min-width:500px" id="home">
+  <!--image-->
+  <img class="w3-image" src="bowlmain.jpg" alt="Healthy Bowl" width="1600" height="800">
+  <div class="w3-display-bottomleft w3-padding-large w3-opacity">
+    <h1 class="w3-xxlarge">Bowl-ToGo</h1>
+  </div>
+</header>
+
+<!-- Main content -->
+<main class="w3-content" style="max-width:1100px">
+
+<!-- About Section -->
+  <section id="about" class="w3-padding-64">
+    <h2>About Us</h2>
+    <!--span-->
+    <p>Bowl-ToGo is a <span class="highlight">student-focused startup</span>
+    located at Nazarbayev University.</p>
+    <!--stong and em-->
+    <p>Our mission is to provide <strong>fast</strong> and <em>nutritious</em>
+    meals for busy students/staff/visitors. </p>
+    <!--q-->
+    <p><q>Healthy food fuels healthy minds.</q></p>
+    <!--hr-->
+    <hr>
+  </section>
+  <!-- Build Section -->
+  <section class="w3-row w3-padding-64" id="build">
+    <div class="w3-col l6 w3-padding-large">
+      <h1 class="w3-center">Build your own Bowl</h1><br>
+      <h4>Choose base</h4>
+      <ul class="w3-text-grey">
+        <li>Rice</li>
+        <li>Quinoa</li>
+        <li>Salad</li>
+      </ul>
+      <p class="w3-text-grey">The base is a first step to have a delicious and nutritious meal!</p><br>
+    
+      <h4>Select Protein</h4>
+      <p class="w3-text-grey">We have various variants of proteins such as like chicken, tofu, salmon</p><br>
+    
+      <h4>Add Toppings</h4>
+      <p class="w3-text-grey">There are a lot of types of toppings starting from vegetables ending with sweet fruits</p><br>
+    
+      <h4>Choose Sauce</h4>
+      <p class="w3-text-grey">Sauce is a cherry on top! Wisely choose it from our library of sauces</p><br>
+    
+      <!--pre-->
+      <pre>
+        Base + Protein + Toppings + Sauce = Your personalized Bowl!
+      </pre>
+    </div>
+    
+    <div class="w3-col l6 w3-padding-large">
+      <img src="build.jpg" class="w3-round w3-image w3-opacity-min" alt="Build your own Bowl" style="width:100%">
+    </div>
+  </section>
+<!-- Quiz Section -->
+<section id="quiz" class="w3-padding-64">
+  <h2 onclick="highlightHeading()">Get Your Discount</h2>
+  <p>Answer both questions to receive a personalized discount.</p>
+  <p>1. How often do you eat healthy?</p>
+  <label><input type="radio" name="q1" value="10"> Rarely </label><br>
+  <label><input type="radio" name="q1" value="20"> Sometimes </label><br>
+  <label><input type="radio" name="q1" value="30"> Always </label><br>
+
+  <p>2. Do you prefer fresh ingredients?</p>
+  <label><input type="radio" name="q2" value="10"> No </label><br>
+  <label><input type="radio" name="q2" value="20"> Yes </label><br>
+
+  <br>
+  <button id="submitBtn" class="w3-button w3-green">Calculate Discount</button>
+  <button id="clearBtn" class="w3-button w3-green">Clear History</button>
+  <p id="result"></p>
+
+  <div id="historyBox">
+    <h3>Quiz History</h3>
+    <ul id="historyList"></ul>
+  </div>
+</section>
+
+  <hr>
+<!--Price table section-->
+<section class="w3-padding-64">
+  <h2>Pricing</h2>
+  <!--table-->
+  <table class="price-table">
+    <caption> Bowl Sizes and Prices</caption>
+    <tr>
+      <th>Size</th>
+      <th>Price</th>
+    </tr>
+    <tr>
+      <td>Small</td>
+      <td>2700 KZT</td>
+    </tr>
+    <tr>
+      <td>Large</td>
+      <td>3900 KZT</td>
+    </tr>
+  </table>
+</section>
+
+<!--Team-->
+<section id="team" class="w3-padding-64">
+  <h2>Our team</h2>
+  <!--flexbox will be applied-->
+  <div class="team-container">
+
+    <div class="team-member">
+      <img src="sabina.jpg" alt="Sabina" class="team-img">
+      <h3>Sabina</h3>
+      <p>Founder & Marketing Lead</p>
+      </div>
+
+    <div class="team-member">
+      <img src="timur.jpg" alt="Timur" class="team-img">
+      <h3>Timur</h3>
+      <p>Nutrition specialist</p>
+      </div>
+
+    <div class="team-member">
+      <img src="nurai.jpg" alt="Nurai" class="team-img">
+      <h3>Nurai</h3>
+      <p>Lead App Developer</p>
+      </div>
+  </div>
+</section>
+
+<!-- Contact Section -->
+  <section class="w3-container w3-padding-64" id="contact">
+    <h2>Contact</h2><br>
+    <p>We are offering our services for everyone! Do not hesitate to contact us.</p>
+    <p class="w3-text-blue-grey w3-large"><b>Bowl-ToGo, Nazarbayev University, Kabanbay Batyr dangyly 53</b></p>
+    <p>You can also contact us by phone 00553123-2323 or email bowltogo@bowl.com, or you can send us a message here:</p>
+    <form action="#" method="post">
+      <p><input class="w3-input w3-padding-16" type="text" placeholder="Name" required name="Name"></p>
+      <p><input class="w3-input w3-padding-16" type="text" placeholder="Concerns/Important message" required name="Concern"></p>
+      <p><input class="w3-input w3-padding-16" type="datetime-local" placeholder="Date and time" required name="date" value="2020-11-16T20:00"></p>
+      <p><input class="w3-input w3-padding-16" type="text" placeholder="Message \ Special requirements" required name="Message"></p>
+      <p><button class="w3-button w3-section special-offer" type="submit">SEND MESSAGE</button></p>
+    </form>
+    <br>
+  </section>
+<!-- Footer -->
+<footer class="w3-center w3-light-grey w3-padding-32">
+  <p>&copy; 2026 Bowl-ToGo | Nazarbayev University</p>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
